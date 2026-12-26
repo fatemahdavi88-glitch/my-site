@@ -1,0 +1,1360 @@
+ <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>کنکور پلاس | آزمون آنلاین کنکور و فنی حرفه ای</title>
+
+<meta name="description" content="کنکور پلاس؛ سامانه آزمون آنلاین کنکور تجربی، ریاضی و انسانی و آزمون فنی حرفه ای ویژه دانشجویان. همراه با زمان سنج، تحلیل اشتباهات و پاسخ تشریحی.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Konkur Plus">
+<meta name="language" content="Persian">
+<meta name="theme-color" content="#20194f">
+
+<meta property="og:title" content="کنکور پلاس | آزمون آنلاین">
+<meta property="og:description" content="آزمون بده، نتیجه بگیر و اشتباهاتت را یاد بگیر.">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"کنکور پلاس",
+ "alternateName":"Konkur Plus",
+ "inLanguage":"fa",
+ "description":"سامانه آزمون آنلاین کنکور و فنی حرفه ای"
+}
+</script>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial;
+    background: #f4f3fa;
+    color: #24213b;
+}
+
+header {
+    background: linear-gradient(120deg,#17143c,#6842bb);
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+header button {
+    background: #f6bd55;
+    color: #222;
+    width: auto;
+}
+
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Tahoma;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: .85;
+}
+
+.hero {
+    background: linear-gradient(120deg,#20194f,#6842bb);
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 2.2;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 25px #0000000b;
+}
+
+h2 {
+    color: #382477;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+select, input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-family: Tahoma;
+    margin-bottom: 12px;
+}
+
+.main-btn {
+    background: #5636a5;
+    color: white;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.gold {
+    background: #f3b84c;
+    color: #222;
+}
+
+.green {
+    background: #159b72;
+    color: white;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.info {
+    background: #f0edff;
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 2;
+    margin: 15px 0;
+}
+
+.question {
+    padding: 18px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.option {
+    display: block;
+    background: #f4f2fb;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.option input {
+    width: auto;
+    margin-left: 10px;
+}
+
+.timer {
+    background: #fff3d8;
+    color: #8c5700;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.result {
+    text-align: center;
+    padding: 25px;
+    background: #e8f8f2;
+    border-radius: 12px;
+    line-height: 2.5;
+}
+
+.answer {
+    background: #f1effb;
+    padding: 17px;
+    border-radius: 10px;
+    margin: 12px 0;
+    line-height: 2.2;
+}
+
+.correct {
+    color: #087a52;
+    font-weight: bold;
+}
+
+.wrong {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.robot {
+    background: linear-gradient(120deg,#20194f,#6842bb);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    line-height: 2.3;
+}
+
+.small {
+    font-size: 12px;
+    color: #777;
+    line-height: 2;
+}
+
+.keyword {
+    display: inline-block;
+    background: #eee9ff;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin: 5px;
+    color: #5636a5;
+}
+
+footer {
+    background: #191638;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2.5;
+    margin-top: 50px;
+}
+
+@media(max-width:700px) {
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 17px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎓 Konkur Plus</div>
+    <button onclick="home()">صفحه اصلی</button>
+</header>
+
+<section class="hero">
+    <h1>به کنکور پلاس خوش آمدید</h1>
+    <p>
+        آزمون بده، مهارتت را بسنج و اشتباهاتت را یاد بگیر.
+        <br>
+        همراه دانش‌آموزان و دانشجویان برای موفقیت.
+    </p>
+    <br>
+    <button class="gold" onclick="goToExam()">شروع آزمون</button>
+</section>
+
+<div class="container">
+
+<!-- انتخاب آزمون -->
+
+<section class="card" id="setup">
+
+<h2>📚 انتخاب نوع آزمون</h2>
+
+<label>نوع آزمون</label>
+
+<select id="examType" onchange="changeExamType()">
+    <option value="konkur">آزمون کنکور</option>
+    <option value="technical">آزمون فنی حرفه ای ویژه دانشجویان</option>
+</select>
+
+<div id="konkurOptions">
+
+    <label>رشته تحصیلی</label>
+
+    <select id="field" onchange="updateSubjects()">
+        <option value="تجربی">علوم تجربی</option>
+        <option value="ریاضی">ریاضی فیزیک</option>
+        <option value="انسانی">علوم انسانی</option>
+    </select>
+
+    <label>درس</label>
+    <select id="subject"></select>
+
+</div>
+
+<div id="technicalOptions" class="hidden">
+
+    <label>مهارت مورد نظر</label>
+
+    <select id="technicalSubject">
+        <option>ICDL</option>
+        <option>HTML و طراحی سایت</option>
+        <option>پایگاه داده و SQL</option>
+        <option>شبکه و کامپیوتر</option>
+        <option>برنامه نویسی پایتون</option>
+    </select>
+
+</div>
+
+<label>تعداد سؤال</label>
+
+<select id="count">
+    <option value="20">۲۰ سؤال</option>
+    <option value="30">۳۰ سؤال</option>
+</select>
+
+<label>سطح دشواری</label>
+
+<select id="level">
+    <option value="آسان">آسان</option>
+    <option value="متوسط">متوسط</option>
+    <option value="سخت">سخت</option>
+</select>
+
+<div class="info" id="priceInfo">
+    هزینه پاسخ تشریحی کل آزمون: ۵۰۰ تومان
+</div>
+
+<button class="main-btn" onclick="startExam()">
+شروع آزمون 🚀
+</button>
+
+</section>
+
+<!-- آزمون -->
+
+<section class="card hidden" id="exam">
+
+<div class="timer" id="timer">زمان: 00:00</div>
+
+<h2 id="examTitle"></h2>
+
+<div id="questions"></div>
+
+<button class="main-btn green" onclick="finishExam()">
+ثبت پاسخ‌ها و مشاهده نتیجه
+</button>
+
+</section>
+
+<!-- نتیجه -->
+
+<section class="card hidden" id="resultSection">
+
+<h2>🏆 نتیجه آزمون</h2>
+
+<div class="result" id="result"></div>
+
+<div class="info" id="paymentInfo"></div>
+
+<button class="main-btn gold" onclick="payment()">
+دریافت پاسخ تشریحی و تحلیل اشتباهات
+</button>
+
+<button class="main-btn" onclick="startExam()">
+شرکت مجدد در آزمون
+</button>
+
+</section>
+
+<!-- پرداخت -->
+
+<section class="card hidden" id="paymentSection">
+
+<h2>💳 پرداخت هزینه پاسخ تشریحی</h2>
+
+<div class="info">
+    <h3>مبلغ قابل پرداخت:</h3>
+    <h2 id="amount"></h2>
+</div>
+
+<p>شماره کارت:</p>
+
+<h3 id="cardNumber">شماره کارت شما</h3>
+
+<button class="main-btn" onclick="copyCard()">
+کپی شماره کارت
+</button>
+
+<br><br>
+
+<p>نام صاحب حساب:</p>
+
+<h3 id="cardOwner">نام صاحب حساب</h3>
+
+<p class="small">
+این نسخه فقط پرداخت آزمایشی دارد.
+با زدن دکمه زیر هیچ پولی جابه‌جا نمی‌شود.
+برای دریافت واقعی پول باید درگاه بانکی معتبر متصل شود.
+</p>
+
+<button class="main-btn green" onclick="testPayment()">
+تأیید پرداخت آزمایشی
+</button>
+
+</section>
+
+<!-- پاسخ تشریحی و ربات -->
+
+<section class="card hidden" id="analysisSection">
+
+<h2>🤖 ربات تحلیلگر اشتباهات</h2>
+
+<div class="robot">
+    سلام! من دستیار آموزشی کنکور پلاس هستم.
+    <br>
+    پاسخ‌های آزمونت را بررسی کردم.
+    <br>
+    سؤال‌های اشتباه را با هم یاد می‌گیریم.
+</div>
+
+<div id="analysisList"></div>
+
+</section>
+
+<!-- پنل مدیریت -->
+
+<section class="card" id="admin">
+
+<h2>⚙️ پنل مدیریت و افزودن سؤال</h2>
+
+<div class="info">
+با این قسمت می‌توانی سؤال‌های جدید برای هر آزمون اضافه کنی.
+</div>
+
+<label>نوع آزمون</label>
+
+<select id="newType" onchange="updateAdminSubjects()">
+    <option value="konkur">کنکور</option>
+    <option value="technical">فنی حرفه ای</option>
+</select>
+
+<div id="newKonkurOptions">
+
+    <label>رشته</label>
+
+    <select id="newField">
+        <option>تجربی</option>
+        <option>ریاضی</option>
+        <option>انسانی</option>
+    </select>
+
+</div>
+
+<label>درس یا مهارت</label>
+
+<select id="newSubject"></select>
+
+<label>سطح دشواری</label>
+
+<select id="newLevel">
+    <option>آسان</option>
+    <option>متوسط</option>
+    <option>سخت</option>
+</select>
+
+<label>متن سؤال</label>
+
+<textarea id="newQuestion" placeholder="متن سؤال را بنویسید"></textarea>
+
+<label>گزینه اول</label>
+<input id="o1">
+
+<label>گزینه دوم</label>
+<input id="o2">
+
+<label>گزینه سوم</label>
+<input id="o3">
+
+<label>گزینه چهارم</label>
+<input id="o4">
+
+<label>شماره پاسخ صحیح (۱ تا ۴)</label>
+<input id="correct" type="number" min="1" max="4">
+
+<label>پاسخ تشریحی و توضیح آموزشی</label>
+
+<textarea id="explain" placeholder="توضیح کامل پاسخ صحیح را بنویسید"></textarea>
+
+<button class="main-btn" onclick="addQuestion()">
+ثبت سؤال جدید
+</button>
+
+<p class="small">
+این پنل فقط در مرورگر فعلی ذخیره می‌کند و برای استفاده عمومی امن نیست.
+</p>
+
+</section>
+
+<!-- سوابق -->
+
+<section class="card">
+
+<h2>📊 سوابق آزمون‌ها</h2>
+
+<div id="history">
+هنوز آزمونی ثبت نشده است.
+</div>
+
+</section>
+
+<!-- سئو -->
+
+<section class="card">
+
+<h2>🔎 درباره کنکور پلاس</h2>
+
+<p style="line-height:2.5">
+کنکور پلاس یک سامانه آموزشی برای تمرین و ارزیابی دانش‌آموزان کنکوری و دانشجویان علاقه‌مند به مهارت‌های فنی و حرفه‌ای است.
+کاربران می‌توانند آزمون بدهند، درصد خود را مشاهده کنند و پاسخ‌های اشتباه را یاد بگیرند.
+</p>
+
+<h3>موضوعات آموزشی سایت</h3>
+
+<span class="keyword">آزمون آنلاین کنکور</span>
+<span class="keyword">آزمون فنی حرفه ای</span>
+<span class="keyword">آزمون ICDL</span>
+<span class="keyword">آموزش HTML</span>
+<span class="keyword">آزمون SQL</span>
+<span class="keyword">آزمون شبکه</span>
+<span class="keyword">تحلیل آزمون</span>
+<span class="keyword">پاسخ تشریحی</span>
+
+</section>
+
+</div>
+
+<footer>
+
+<h2 style="color:white">Konkur Plus</h2>
+
+<p>مسیر موفقیت از اینجا آغاز می‌شود.</p>
+
+<p>آزمون کنکور و فنی حرفه ای</p>
+
+<p>تمامی حقوق متعلق به کنکور پلاس است.</p>
+
+</footer>
+
+<script>
+
+// اطلاعات پرداخت آزمایشی
+const CARD_NUMBER = "شماره کارت خود را وارد کنید";
+const CARD_OWNER = "نام صاحب حساب";
+
+// قیمت‌ها
+const PRICES = {
+    konkur: 500,
+    technical: 700
+};
+
+// بانک سؤال‌ها
+let database = JSON.parse(
+    localStorage.getItem("konkurQuestions") || "null"
+);
+
+if (!database) {
+
+database = [
+
+{
+type:"konkur", field:"تجربی",
+subject:"زیست شناسی", level:"آسان",
+q:"واحد اصلی ساختار موجودات زنده چیست؟",
+options:["بافت","سلول","اندام","دستگاه"],
+correct:1,
+explanation:"سلول کوچک‌ترین واحد ساختاری و عملکردی موجودات زنده است. بافت از مجموعه‌ای از سلول‌ها تشکیل می‌شود."
+},
+
+{
+type:"konkur", field:"تجربی",
+subject:"زیست شناسی", level:"متوسط",
+q:"کدام اندامک در تولید انرژی سلولی نقش دارد؟",
+options:["ریبوزوم","میتوکندری","هسته","واکوئل"],
+correct:1,
+explanation:"میتوکندری محل اصلی تولید ATP در تنفس هوازی سلول است."
+},
+
+{
+type:"konkur", field:"تجربی",
+subject:"شیمی", level:"آسان",
+q:"نماد شیمیایی اکسیژن چیست؟",
+options:["O","H","C","N"],
+correct:0,
+explanation:"نماد شیمیایی عنصر اکسیژن حرف O است."
+},
+
+{
+type:"konkur", field:"تجربی",
+subject:"فیزیک", level:"آسان",
+q:"واحد اندازه‌گیری نیرو چیست؟",
+options:["ژول","وات","نیوتون","متر"],
+correct:2,
+explanation:"واحد نیرو در دستگاه SI نیوتون است."
+},
+
+{
+type:"konkur", field:"تجربی",
+subject:"ریاضی", level:"آسان",
+q:"حاصل ۵ ضربدر ۴ چیست؟",
+options:["۱۵","۲۰","۲۵","۳۰"],
+correct:1,
+explanation:"۵ ضربدر ۴ برابر ۲۰ است."
+},
+
+{
+type:"konkur", field:"ریاضی",
+subject:"ریاضی", level:"آسان",
+q:"مجموع زاویه‌های داخلی مثلث چند درجه است؟",
+options:["۹۰","۱۸۰","۲۷۰","۳۶۰"],
+correct:1,
+explanation:"مجموع زاویه‌های داخلی هر مثلث ۱۸۰ درجه است."
+},
+
+{
+type:"konkur", field:"ریاضی",
+subject:"فیزیک", level:"متوسط",
+q:"سرعت متوسط برابر است با:",
+options:["زمان تقسیم بر مسافت","مسافت تقسیم بر زمان","نیرو تقسیم بر جرم","جرم تقسیم بر حجم"],
+correct:1,
+explanation:"سرعت متوسط از تقسیم مسافت طی‌شده بر زمان به دست می‌آید."
+},
+
+{
+type:"konkur", field:"انسانی",
+subject:"اقتصاد", level:"آسان",
+q:"منظور از عرضه چیست؟",
+options:["مقدار کالای ارائه‌شده برای فروش","مقدار تقاضا","هزینه تولید","درآمد دولت"],
+correct:0,
+explanation:"عرضه مقدار کالا یا خدمتی است که فروشندگان برای فروش ارائه می‌کنند."
+},
+
+{
+type:"konkur", field:"انسانی",
+subject:"تاریخ", level:"آسان",
+q:"تاریخ به بررسی چه چیزی می‌پردازد؟",
+options:["رویدادهای گذشته انسان","ساختار سلول","قوانین فیزیک","واکنش‌های شیمیایی"],
+correct:0,
+explanation:"تاریخ دانش بررسی و مطالعه رویدادهای گذشته انسان است."
+},
+
+{
+type:"konkur", field:"انسانی",
+subject:"جغرافیا", level:"آسان",
+q:"جغرافیا چه چیزی را مطالعه می‌کند؟",
+options:["زمین و روابط انسان و محیط","فقط ادبیات","فقط اقتصاد","ساختار اتم"],
+correct:0,
+explanation:"جغرافیا پدیده‌های طبیعی و انسانی و روابط میان آن‌ها را بررسی می‌کند."
+},
+
+{
+type:"technical", subject:"ICDL", level:"آسان",
+q:"کدام نرم‌افزار برای تایپ و ویرایش متن استفاده می‌شود؟",
+options:["Excel","Word","PowerPoint","Paint"],
+correct:1,
+explanation:"Microsoft Word برای تایپ، ویرایش و قالب‌بندی اسناد متنی استفاده می‌شود."
+},
+
+{
+type:"technical", subject:"ICDL", level:"آسان",
+q:"کلید میانبر ذخیره فایل چیست؟",
+options:["Ctrl+C","Ctrl+V","Ctrl+S","Ctrl+X"],
+correct:2,
+explanation:"ترکیب Ctrl و S دستور ذخیره فایل را اجرا می‌کند."
+},
+
+{
+type:"technical", subject:"ICDL", level:"متوسط",
+q:"در Excel هر خانه جدول چه نام دارد؟",
+options:["Slide","Cell","Page","Folder"],
+correct:1,
+explanation:"هر خانه در صفحه گسترده Excel یک Cell یا سلول نام دارد."
+},
+
+{
+type:"technical", subject:"HTML و طراحی سایت", level:"آسان",
+q:"HTML برای چه کاری استفاده می‌شود؟",
+options:["ساختار صفحات وب","ویرایش عکس","ساخت پایگاه داده","ساخت سیستم عامل"],
+correct:0,
+explanation:"HTML زبان نشانه‌گذاری برای ساختاردهی محتوای صفحات وب است."
+},
+
+{
+type:"technical", subject:"HTML و طراحی سایت", level:"آسان",
+q:"کدام تگ برای عنوان اصلی HTML استفاده می‌شود؟",
+options:["<p>","<h1>","<img>","<br>"],
+correct:1,
+explanation:"تگ h1 برای عنوان سطح اول صفحه استفاده می‌شود."
+},
+
+{
+type:"technical", subject:"HTML و طراحی سایت", level:"متوسط",
+q:"کدام ویژگی برای تعیین آدرس تصویر استفاده می‌شود؟",
+options:["href","src","class","alt"],
+correct:1,
+explanation:"ویژگی src آدرس فایل تصویر را در تگ img مشخص می‌کند."
+},
+
+{
+type:"technical", subject:"پایگاه داده و SQL", level:"آسان",
+q:"SQL برای چه کاری استفاده می‌شود؟",
+options:["مدیریت و پرس‌وجوی پایگاه داده","طراحی تصویر","ویرایش فیلم","ساخت موسیقی"],
+correct:0,
+explanation:"SQL زبانی برای تعریف، مدیریت و پرس‌وجوی پایگاه داده‌های رابطه‌ای است."
+},
+
+{
+type:"technical", subject:"پایگاه داده و SQL", level:"آسان",
+q:"کدام دستور برای نمایش اطلاعات جدول استفاده می‌شود؟",
+options:["DELETE","SELECT","DROP","UPDATE"],
+correct:1,
+explanation:"دستور SELECT برای بازیابی و نمایش داده‌ها استفاده می‌شود."
+},
+
+{
+type:"technical", subject:"شبکه و کامپیوتر", level:"آسان",
+q:"IP Address چه چیزی را مشخص می‌کند؟",
+options:["نشانی دستگاه در شبکه","اندازه مانیتور","سرعت تایپ","نام نرم‌افزار"],
+correct:0,
+explanation:"نشانی IP برای شناسایی و آدرس‌دهی دستگاه در شبکه استفاده می‌شود."
+},
+
+{
+type:"technical", subject:"برنامه نویسی پایتون", level:"آسان",
+q:"برای نمایش متن در پایتون از کدام دستور استفاده می‌شود؟",
+options:["print()","input()","if","for"],
+correct:0,
+explanation:"تابع print برای نمایش خروجی در پایتون استفاده می‌شود."
+}
+
+];
+
+database.forEach((q,i) => {
+    q.id = q.id || "initial_" + i;
+});
+
+localStorage.setItem("konkurQuestions",JSON.stringify(database));
+
+}
+
+// رشته‌ها و درس‌ها
+const subjects = {
+"تجربی":["زیست شناسی","شیمی","فیزیک","ریاضی"],
+"ریاضی":["ریاضی","فیزیک","شیمی"],
+"انسانی":["اقتصاد","تاریخ","جغرافیا","عربی","علوم و فنون ادبی"]
+};
+
+const technicalSubjects = [
+"ICDL",
+"HTML و طراحی سایت",
+"پایگاه داده و SQL",
+"شبکه و کامپیوتر",
+"برنامه نویسی پایتون"
+];
+
+let currentQuestions = [];
+let examAnswers = {};
+let lastResult = [];
+let examType = "";
+let examFinished = false;
+let timerInterval;
+let seconds = 0;
+let correctCount = 0;
+
+function updateSubjects() {
+
+let field = document.getElementById("field").value;
+let select = document.getElementById("subject");
+
+select.innerHTML = "";
+
+subjects[field].forEach(s => {
+    select.innerHTML += `<option>${s}</option>`;
+});
+
+}
+
+updateSubjects();
+
+function updateAdminSubjects() {
+
+let type = document.getElementById("newType").value;
+let select = document.getElementById("newSubject");
+
+select.innerHTML = "";
+
+if (type === "konkur") {
+
+    document.getElementById("newKonkurOptions").classList.remove("hidden");
+
+    let field = document.getElementById("newField").value;
+
+    subjects[field].forEach(s => {
+        select.innerHTML += `<option>${s}</option>`;
+    });
+
+} else {
+
+    document.getElementById("newKonkurOptions").classList.add("hidden");
+
+    technicalSubjects.forEach(s => {
+        select.innerHTML += `<option>${s}</option>`;
+    });
+
+}
+
+}
+
+document.getElementById("newField").addEventListener("change",updateAdminSubjects);
+
+updateAdminSubjects();
+
+function changeExamType() {
+
+let type = document.getElementById("examType").value;
+
+if (type === "konkur") {
+
+    document.getElementById("konkurOptions").classList.remove("hidden");
+    document.getElementById("technicalOptions").classList.add("hidden");
+
+    document.getElementById("priceInfo").innerText =
+    "هزینه پاسخ تشریحی کل آزمون: ۵۰۰ تومان";
+
+} else {
+
+    document.getElementById("konkurOptions").classList.add("hidden");
+    document.getElementById("technicalOptions").classList.remove("hidden");
+
+    document.getElementById("priceInfo").innerText =
+    "هزینه پاسخ تشریحی کل آزمون فنی حرفه ای: ۷۰۰ تومان";
+
+}
+
+}
+
+function shuffle(array) {
+
+let a = [...array];
+
+for (let i=a.length-1; i>0; i--) {
+
+    let j = Math.floor(Math.random()*(i+1));
+
+    [a[i],a[j]] = [a[j],a[i]];
+
+}
+
+return a;
+
+}
+
+function startExam() {
+
+clearInterval(timerInterval);
+
+examType = document.getElementById("examType").value;
+
+let subject, field = "";
+
+if (examType === "konkur") {
+
+    field = document.getElementById("field").value;
+    subject = document.getElementById("subject").value;
+
+} else {
+
+    subject = document.getElementById("technicalSubject").value;
+
+}
+
+let level = document.getElementById("level").value;
+let count = Number(document.getElementById("count").value);
+
+let used = JSON.parse(
+    localStorage.getItem("usedQuestions") || "[]"
+);
+
+let available = database.filter(q => {
+
+    if (q.type !== examType || q.level !== level) return false;
+
+    if (examType === "konkur") {
+        return q.field === field && q.subject === subject;
+    }
+
+    return q.subject === subject;
+
+});
+
+let unused = available.filter(q => !used.includes(q.id));
+
+if (unused.length < count) {
+
+    alert(
+        "برای این آزمون سؤال کافی وجود ندارد.\n" +
+        "تعداد سؤال‌های جدید موجود: " + unused.length +
+        "\nبرای آزمون " + count +
+        " سؤالی باید سؤال‌های بیشتری از پنل مدیریت اضافه کنید."
+    );
+
+    return;
+
+}
+
+currentQuestions = shuffle(unused).slice(0,count);
+
+currentQuestions.forEach(q => {
+
+    if (!q.id) q.id = "q" + Math.random().toString(36).slice(2);
+
+    q.shuffledOptions = shuffle(
+        q.options.map((text,index) => ({
+            text:text,
+            index:index
+        }))
+    );
+
+});
+
+examAnswers = {};
+examFinished = false;
+seconds = 0;
+
+document.getElementById("examTitle").innerText =
+    subject + " | " + count + " سؤال";
+
+let html = "";
+
+currentQuestions.forEach((q,i) => {
+
+    html += `<div class="question">
+    <h3>${i+1}. ${q.q}</h3>`;
+
+    q.shuffledOptions.forEach(opt => {
+
+        html += `
+        <label class="option">
+        <input type="radio"
+        name="q${i}"
+        value="${opt.index}"
+        onchange="examAnswers[${i}]=${opt.index}">
+        ${escapeHTML(opt.text)}
+        </label>`;
+
+    });
+
+    html += "</div>";
+
+});
+
+document.getElementById("questions").innerHTML = html;
+
+document.getElementById("exam").classList.remove("hidden");
+document.getElementById("resultSection").classList.add("hidden");
+document.getElementById("paymentSection").classList.add("hidden");
+document.getElementById("analysisSection").classList.add("hidden");
+
+document.getElementById("exam").scrollIntoView();
+
+timerInterval = setInterval(() => {
+
+    seconds++;
+
+    let min = Math.floor(seconds/60);
+    let sec = seconds%60;
+
+    document.getElementById("timer").innerText =
+    "زمان: " +
+    String(min).padStart(2,"0") + ":" +
+    String(sec).padStart(2,"0");
+
+},1000);
+
+}
+
+function finishExam() {
+
+if (examFinished) return;
+
+clearInterval(timerInterval);
+
+examFinished = true;
+
+correctCount = 0;
+
+currentQuestions.forEach((q,i) => {
+
+    if (examAnswers[i] === q.correct) {
+        correctCount++;
+    }
+
+});
+
+let count = currentQuestions.length;
+
+let unanswered = count - Object.keys(examAnswers).length;
+let wrong = count - correctCount - unanswered;
+let percent = Math.round(correctCount/count*100);
+
+lastResult = currentQuestions;
+
+let used = JSON.parse(
+    localStorage.getItem("usedQuestions") || "[]"
+);
+
+currentQuestions.forEach(q => used.push(q.id));
+
+localStorage.setItem(
+    "usedQuestions",
+    JSON.stringify([...new Set(used)])
+);
+
+document.getElementById("result").innerHTML = `
+<h2>آزمون تمام شد 🎉</h2>
+<h3>پاسخ صحیح: ${correctCount}</h3>
+<h3>پاسخ اشتباه: ${wrong}</h3>
+<h3>بدون پاسخ: ${unanswered}</h3>
+<h2>درصد: ${percent}%</h2>
+<p>زمان آزمون: ${Math.floor(seconds/60)} دقیقه</p>
+`;
+
+let price = PRICES[examType];
+
+document.getElementById("paymentInfo").innerText =
+"برای دریافت پاسخ تشریحی و تحلیل اشتباهات کل آزمون باید " +
+price + " تومان پرداخت کنید.";
+
+document.getElementById("exam").classList.add("hidden");
+document.getElementById("resultSection").classList.remove("hidden");
+
+saveHistory(correctCount,count,percent);
+
+}
+
+function payment() {
+
+let price = PRICES[examType];
+
+document.getElementById("amount").innerText =
+price + " تومان";
+
+document.getElementById("cardNumber").innerText =
+CARD_NUMBER;
+
+document.getElementById("cardOwner").innerText =
+CARD_OWNER;
+
+document.getElementById("paymentSection").classList.remove("hidden");
+
+document.getElementById("paymentSection").scrollIntoView();
+
+}
+
+function copyCard() {
+
+if (CARD_NUMBER.includes("شماره")) {
+
+    alert("شماره کارت را ابتدا در کد وارد کنید.");
+    return;
+
+}
+
+if (!navigator.clipboard) {
+
+    alert("امکان کپی خودکار در این مرورگر فعال نیست.");
+    return;
+
+}
+
+navigator.clipboard.writeText(CARD_NUMBER)
+.then(() => alert("شماره کارت کپی شد."))
+.catch(() => alert("کپی خودکار انجام نشد."));
+
+}
+
+function testPayment() {
+
+if (!lastResult.length) {
+
+    alert("ابتدا آزمون بدهید.");
+    return;
+
+}
+
+let price = PRICES[examType];
+
+if (!confirm(
+    "پرداخت آزمایشی " + price +
+    " تومان انجام شود؟ هیچ پول واقعی منتقل نمی‌شود."
+)) return;
+
+showAnalysis();
+
+}
+
+function showAnalysis() {
+
+let html = "";
+
+let wrongQuestions = [];
+
+lastResult.forEach((q,i) => {
+
+    let selected = examAnswers[i];
+
+    if (selected !== q.correct) {
+
+        wrongQuestions.push(q);
+
+        let selectedText = selected === undefined
+            ? "بدون پاسخ"
+            : q.options[selected];
+
+        html += `
+        <div class="answer">
+
+        <h3>سؤال ${i+1}: ${escapeHTML(q.q)}</h3>
+
+        <p class="wrong">
+        پاسخ شما: ${escapeHTML(selectedText)}
+        </p>
+
+        <p class="correct">
+        پاسخ صحیح: ${escapeHTML(q.options[q.correct])}
+        </p>
+
+        <p>
+        <strong>توضیح آموزشی ربات:</strong>
+        ${escapeHTML(q.explanation)}
+        </p>
+
+        </div>`;
+
+    }
+
+});
+
+if (wrongQuestions.length === 0) {
+
+    html = `
+    <div class="answer">
+    آفرین! تمام سؤال‌ها را درست پاسخ داده‌ای.
+    هیچ پاسخ اشتباهی نداری.
+    </div>`;
+
+} else {
+
+    html = `
+    <div class="robot">
+    من ${wrongQuestions.length} سؤال اشتباه یا بدون پاسخ پیدا کردم.
+    بیایید دلیل پاسخ درست را یاد بگیریم.
+    </div>
+    ` + html;
+
+}
+
+document.getElementById("analysisList").innerHTML = html;
+
+document.getElementById("paymentSection").classList.add("hidden");
+
+document.getElementById("analysisSection").classList.remove("hidden");
+
+document.getElementById("analysisSection").scrollIntoView();
+
+}
+
+function addQuestion() {
+
+let type = document.getElementById("newType").value;
+
+let field = type === "konkur"
+    ? document.getElementById("newField").value
+    : "";
+
+let subject = document.getElementById("newSubject").value;
+
+let level = document.getElementById("newLevel").value;
+
+let q = document.getElementById("newQuestion").value.trim();
+
+let options = [
+    document.getElementById("o1").value.trim(),
+    document.getElementById("o2").value.trim(),
+    document.getElementById("o3").value.trim(),
+    document.getElementById("o4").value.trim()
+];
+
+let correct = Number(document.getElementById("correct").value)-1;
+
+let explanation = document.getElementById("explain").value.trim();
+
+if (
+    !q ||
+    !subject ||
+    options.some(x=>!x) ||
+    !Number.isInteger(correct) ||
+    correct<0 ||
+    correct>3 ||
+    !explanation
+) {
+
+    alert("لطفاً تمام قسمت‌ها را تکمیل کنید.");
+    return;
+
+}
+
+database.push({
+
+    id:"q" + Math.random().toString(36).slice(2),
+    type,
+    field,
+    subject,
+    level,
+    q,
+    options,
+    correct,
+    explanation
+
+});
+
+localStorage.setItem(
+    "konkurQuestions",
+    JSON.stringify(database)
+);
+
+alert("سؤال با موفقیت ثبت شد.");
+
+[
+"newQuestion","o1","o2","o3","o4",
+"correct","explain"
+].forEach(id => {
+    document.getElementById(id).value = "";
+});
+
+}
+
+function saveHistory(correct,count,percent) {
+
+let history = JSON.parse(
+    localStorage.getItem("examHistory") || "[]"
+);
+
+history.unshift({
+
+    date:new Date().toLocaleDateString("fa-IR"),
+    type:examType,
+    correct,
+    count,
+    percent
+
+});
+
+localStorage.setItem(
+    "examHistory",
+    JSON.stringify(history.slice(0,30))
+);
+
+showHistory();
+
+}
+
+function showHistory() {
+
+let history = JSON.parse(
+    localStorage.getItem("examHistory") || "[]"
+);
+
+if (!history.length) return;
+
+document.getElementById("history").innerHTML =
+history.map(h => `
+
+<div class="answer">
+
+تاریخ: ${h.date}<br>
+نوع آزمون: ${h.type === "konkur" ? "کنکور" : "فنی حرفه ای"}<br>
+پاسخ صحیح: ${h.correct} از ${h.count}<br>
+درصد: ${h.percent}%
+
+</div>
+
+`).join("");
+
+}
+
+function escapeHTML(value) {
+
+return String(value).replace(/[&<>"']/g, function(c) {
+
+    return {
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        '"':"&quot;",
+        "'":"&#039;"
+    }[c];
+
+});
+
+}
+
+function home() {
+
+window.scrollTo({
+    top:0,
+    behavior:"smooth"
+});
+
+}
+
+function goToExam() {
+
+document.getElementById("setup").scrollIntoView({
+    behavior:"smooth"
+});
+
+}
+
+showHistory();
+
+</script>
+
+</body>
+</html>
